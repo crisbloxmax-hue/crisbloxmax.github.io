@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Energía Electrica</title>
+
+    <style>
+        body {
+            margin: 5;
+             font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* CONTENEDOR GENERAL */
+        .contenedor {
+            display: flex;
+            height: 100vh;
+        }
+
+        /* MENÚ LATERAL */
+        .menu {
+            width: 250px;
+            background-color: #808080;
+            color: white;
+            padding: 20px;
+           
+        }
+
+        .menu h2 {
+            text-align: center;
+        }
+
+        .menu button {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: none;
+            background-color: #C0C0C0;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;Z
+        }
+
+        .menu button:hover {
+            background-color: #C0C0C0;
+        }
+
+        /* CONTENIDO */
+        .contenido {
+            flex: 1;
+            padding: 30px;
+            background-color: #FFFFFF;
+            overflow-y: auto;
+        }
+
+        .seccion {
+            display: none;
+        }
+
+        .seccion h2 {
+            color: #000000;
+        }
+    </style>
+
+    <script>
+        function mostrarSeccion(id) {
+            let secciones = document.getElementsByClassName("seccion");
+            for (let i = 0; i < secciones.length; i++) {
+                secciones[i].style.display = "none";	
+            }
+            document.getElementById(id).style.display = "block";
+        }
+    </script>
+</head>
+
+<body onload="mostrarSeccion('intro')">
+
+    <div class="contenedor">
+
+        <!-- MENÚ -->
+        <div class="menu">
+            <h2>Menú</h2>
+            <button onclick="mostrarSeccion('intro')">1. Introducción a la energía electrica. </button>
+            <button onclick="mostrarSeccion('futuro')">2. Presente y futuro de la energía electrica</button>
+            <button onclick="mostrarSeccion('tics')">3. Energía electrica y el uso</button>
+            <button onclick="mostrarSeccion('paneles')">4. Tipos de uso de la energia electrica</button>
+            <button onclick="mostrarSeccion('origen')">5. ¿Cual fue el origen de la energia electrica?</button>
+            <button onclick="mostrarSeccion('proyectos')">6. Proyectos arduino.</button> 
+            <button onclick="mostrarSeccion('dominios')">7. Dominios de internet.</button>  
+            <button onclick="mostrarSeccion('inteligencia artesanal')">8.Como crear una pagina web usando la IA.</button>   Ultima vez actualizado: 04:15 p. m. 10/02/2026
+        </div>
+
+
+        <!-- CONTENIDO -->
+        <div class="contenido">
+
+            <div id="intro" class="seccion">
+                <h2>Introducción a la energía electrica.</h2>
+                <p>
+                    La energía eléctrica es una forma de energía que proviene del movimiento de partículas cargadas (electrones) a través de un conductor, generada por una diferencia de potencial, y es increíblemente versátil, transformándose en luz, calor o movimiento para alimentar hogares e industrias, siendo una energía secundaria derivada de fuentes primarias como combustibles fósiles o renovables.                                                                                                                   
+                </p>
+                <img src = "descarga idkkkkkkk.jpg">
+                  <a href = "https://google.com" target = "_blank"> Ir a Google.</a>
+            </div>
+
+            <div id="futuro" class="seccion">
+                <h2>Presente y futuro de la energía electrica </h2>
+                <p>
+                    El futuro energético mundial presenta un incremento en generación eléctrica debido al crecimiento de la población y a la demanda que habrá en el uso de nuevas tecnologías. Se estima que la generación eléctrica mundial aumentará alrededor de los 60,000 TWh para 2050.
+                </p>
+                </p>
+            </div>
+
+            <div id="tics" class="seccion">
+                <h2>Energía electrica y el uso</h2>
+                <p>
+                    La energía eléctrica es un recurso esencial en la vida moderna, que impulsa desde las actividades cotidianas en el hogar hasta procesos industriales y sistemas de transporte. Su versatilidad y eficiencia la convierten en la forma de energía más utilizada a nivel mundial.
+                </p>
+                <img src = "idk descarga no se}.jpg">
+            </div>
+
+            <div id="paneles" class="seccion">
+                <h2>Tipos de uso de la energia electrica</h2>
+                <ul>
+                    <li><b>Uso personal:</b> Para cocina,television y aparatos electronicos</li>   
+                    <li><b>Uso empresarial:</b> Para maquinas o luz de las oficinas de las empresas.</li>  
+                    <li><b> Uso para oficinas:</b> Se usa principalmente para la electricidad que alimenta todas las computadoras.</li>  
+                </ul>
+                 <p>
+                    La elección del tipo de electricidad depende del que la usa.
+                </p>
+              <p>
+            </div>
+
+            <div id="origen" class="seccion">
+                <h2>¿Cual fue el origen de la energia electrica?</h2>
+                <p>
+                    Fue descubierta por el químico y físico inglés Michael Faraday (1791 - 1867), cuando al mover un imán a través de un circuito cerrado de alambre conductor, se generaba una corriente eléctrica.
+                </p>
+                <p>
+                    Sus credores fueron:
+                </p>
+                <ul>
+                    <li>Tales de Mileto</li>
+                    <li>Benjamin Franklin</li>
+                    <li>Alessandro Volta</li>
+                    <li>Michael Faraday</li>
+                    <li>Thomas Edison</li>
+                    <li>Nikola Tesla</li>
+                </ul>
+                </p>
+                <h1>energia electrica</h1>
+            
+               <img src = "origen.jpg">
+            </div>
+            <div id="proyectos" class="seccion">
+                 <h2>Arduino</h2>
+                 <ul>
+                    <li><b>Bomba de agua:</b> Bomba de agua para bombear agua cada cierta hora o segundos.</li>
+                </ul>
+                <p>	
+                    Proyectos de arduino con el codigo
+                </p>
+                <p>
+            Codigo de la bomba de agua:
+            </p>
+            <p>
+            <ul>
+             //definicion del pin donde esta conectando el relevador.
+        <li> int rele=7; </li>
+ 
+           <li> Void setup () { </li>
+           <li>Pinmode (rele,OUTPUT);//configura  el pin como salida </li>
+           <li>  DigitalWrite(rele,Low);//bomba apagada al iniciar </li>      
+           <li> } </li>
+          
+            <li> VoidLoop() {
+             <li>digitalWrite(rele,HIGH);//enciende la bomba</li>
+            <li> delay(5000);//espera 5 segundos</li>
+             <li>digitalWrite(rele,Low);//apaga la bomba</li>
+             <li>delay(5000);//espera 5 segundos</li>
+             <li>}</li>
+ </p>
+             <img src = "arduino.png">
+            </div>
+
+                   <div id="dominios" class="seccion">
+                <h2>Dominios de internet.</h2>
+                <p>
+                  Los dominios de internet son aquellos que se utilizan para un sitio web de internet por ejemplo:.com,.edu,.info,.org;ademas se utilizan para identificar de que es la web por ejemplo .edu para paginas de educacion, .org para organizaciones de recaudacion.etc..
+                 o .net para paginas de networks que es de internet *eso creo*.
+                </p>
+        <h1>Dominios de internet</h1>
+<table border = "30">
+  <tr>
+    <td>Dominio</td>
+    <td>SIgnificado</td>
+  </tr>
+  <tr>
+    <td>.com</td>
+    <td>Para paginas comerciales,es el mas usado de todos y se les cobra mas a los que lo usan.</td>
+
+  </tr>
+  <tr>
+    <td>.org</td>
+    <td>Para paginas de organizaciones par arecaudar fondos.</td>
+
+  </tr>
+  <tr>
+    <td>.edu</td>
+    <td>Para paginas de educacion o de informacion acerca de la escuela.</td>
+  </tr>
+  <tr>
+    <td>.info</td>
+    <td>Para paginas de informacion.</td>
+  </tr>
+
+  <tr>
+    <td>.biz</td>
+    <td>Paginas de negocios.</td>
+  </tr>
+
+  <tr>
+    <td>.net</td>
+    <td>Para paginas de Networks.</td>
+  </tr>
+
+  <tr>
+    <td>.mx</td>
+    <td>Para paginas de mexico como para informacion de el pais.</td>
+  </tr>
+</table>
+  <img src = "imagen com.png">
+
+               <h1> Costo de dominios de internet </h1>
+              <table border = "30">
+  <tr>
+    <td>Dominio</td>
+    <td>Costo</td>
+  </tr>
+  <tr>
+    <td>.com</td>
+    <td>Entre $280 y $550 pesos anuales en promedio.</td>
+
+  </tr>
+  <tr>
+    <td>.org</td>
+    <td>Entre $140 y $300 pesos anuales en promedio.</td>
+
+  </tr>
+  <tr>
+    <td>.edu</td>
+    <td>Entre $70 y $120 pesos anuales en promedio.</td>
+  </tr>
+  <tr>
+    <td>.info</td>
+    <td>Entre $100 y $170 pesos anuales en promedio.</td>
+  </tr>
+  <tr>
+    <td>.biz</td>
+    <td>Entre $80 y $120 pesos anuales en promedio.</td>
+  </tr>
+  <tr>
+    <td>.net</td>
+    <td>Entre $170 y $200 pesos anuales en promedio.</td>
+  </tr>
+  <tr>
+    <td>.mx</td>
+    <td>Entre $170 y $300 pesos anuales en promedio.</td>
+  </tr>
+</table>
+            <img src = "Money Talks.jpg">
+
+                 <h1>Paginas de alojamiento gratuito para paginas Web </h1>
+              <table border = "30">
+  <tr>
+    <td>Dominio</td>
+    <td>Costo</td>
+  </tr>
+  <tr>
+    <td>Yahoo</td>
+    <td>El mas recomendable hasta el momento.</td>
+
+  </tr>
+  <tr>
+    <td>Wix</td>
+    <td>Este es mas o menos recomendable ya que salen anuncios mientras haces tu pagina.</td>
+
+  </tr>
+  <tr>
+    <td>GitHub</td>
+    <td>Uno de los mas recomendables para iniciar en las paginas Web.</td>
+  </tr>
+</table>
+</div>
+                  <div id="inteligencia artesanal" class="seccion">
+                <h2>¿Que es la inteligencia artificial?</h2>
+                <p>
+                    La inteligencia artesanal es la combinación de la sabiduría tradicional, la destreza manual y la creatividad humana potenciada por herramientas tecnológicas modernas. A diferencia de la IA (Inteligencia Artificial) que automatiza, la inteligencia artesanal busca crear significado, intenciones y productos únicos ("hechos a mano"), fusionando la memoria histórica con la innovación digital.
+                </p> 
+ <h2>¿Como ayuda la IA a crear paginas web?</h2>
+                <p>
+                  El creador de sitios web con IA utiliza Procesamiento del Lenguaje Natural para comprender tu visión a través del chat, y luego crea rápidamente sitios más personalizados que antes, superando las posibilidades de ADI.
+                </p>
+ <h2>¿Cuales son las herramientas de la IA mas utilizadas?</h2>
+<table border = "30">
+  <tr>
+    <td>Herramienta. </td>
+    <td>Tipo de uso.</td>
+  </tr>
+  <tr>
+    <td>DALL-E 3</td>
+    <td>Generación visual (imágenes).</td>
+
+  </tr>
+  <tr>
+    <td>Adobe Firefly</td>
+    <td>Creatividad y diseño visual</td>
+
+  </tr>
+  <tr>
+    <td>ElevenLabs</td>
+    <td>Generación de voz y audio</td>
+  </tr>
+  <tr>
+    <td>Microsoft 365 Copilot</td>
+    <td>Productividad y oficina.</td>
+  </tr>
+</table>
+  <img src = "images (2).jpg">
+                
+            </div>
+
+        </div>
+
+    </div>
+  
+      <h3>Visitas a esta pagina.</h3>
+         <p id ="contador"> </p> 
+          <script>
+           if (localStorage.visitas)
+            {localStorage.visitas = Number(localStorage.visitas)+1;}
+            else{
+                  localStorage.visitas=1; 
+                   }
+                   document.getElementByld("contador").
+                   innerHTML = localStorage.visitas;        
+                    </script>
+
+                         <p> Mis otras paginas:</p>
+               <a href = "pagina.html"> ¿Que es la informatica? </a>
+
+                                            <marquee bgcolor = "sky blue"  behavior = "scroll" direction = "left"> Hola si lees esto ve a mi otra pagina :3. </marquee> 
+</body>
+</html>
